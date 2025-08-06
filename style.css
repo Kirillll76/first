@@ -1,0 +1,16 @@
+ p {
+     color: red;
+ }
+
+ .text {
+     font-size: 22px;
+     color:blue;
+ }
+ 
+
+ button {
+    color: white;
+    padding: 12px;
+    background-color: blue;
+    border-radius: 12px;
+ }
